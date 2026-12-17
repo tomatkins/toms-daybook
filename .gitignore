@@ -1,0 +1,23 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swiftpm/
+.build/
+
+# macOS
+.DS_Store
+
+# Never commit personal financial data
+starter-data*.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+exports/

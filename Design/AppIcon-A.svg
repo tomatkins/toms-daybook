@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Sun rising over the water">
+<defs>
+<linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A5C"></stop><stop offset="0.62" stop-color="#FFC94D"></stop></linearGradient>
+<linearGradient id="seaA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3AA6DD"></stop><stop offset="1" stop-color="#1B5FA6"></stop></linearGradient>
+<clipPath id="upA"><rect x="0" y="0" width="1024" height="640"></rect></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#skyA)"></rect>
+<line x1="769" y1="557" x2="873" y2="523" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="730" y1="481" x2="819" y2="417" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="671" y1="422" x2="735" y2="333" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="595" y1="383" x2="629" y2="279" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="512" y1="370" x2="512" y2="260" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="429" y1="383" x2="395" y2="279" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="353" y1="422" x2="289" y2="333" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="294" y1="481" x2="205" y2="417" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line><line x1="255" y1="557" x2="151" y2="523" stroke="#FFF4D6" stroke-width="28" stroke-linecap="round"></line>
+<circle cx="512" cy="640" r="220" fill="#FFF4D6" clip-path="url(#upA)"></circle>
+<rect x="0" y="640" width="1024" height="384" fill="url(#seaA)"></rect>
+<rect x="352" y="690" width="320" height="22" rx="11" fill="#FFE3A3" opacity="0.85"></rect>
+<rect x="402" y="750" width="220" height="20" rx="10" fill="#FFE3A3" opacity="0.6"></rect>
+<rect x="452" y="806" width="120" height="18" rx="9" fill="#FFE3A3" opacity="0.4"></rect>
+</svg>
